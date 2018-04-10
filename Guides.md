@@ -41,7 +41,7 @@ Astral TERA now comes with guides that can be linked directly in chat. Please le
 | Slayer PVE Fundamentals    | slayer, deadclass, slayerpve                    |  https://essentialmana.com/slayer-pve-fundamentals/               | 
 | Basic DPS Guidelines       | dps, basicdps                                   |  https://essentialmana.com/basic-dps-guideline/                   | 
 | Basic Tanking Guidelines   |  tanking                                          |  https://essentialmana.com/offensive-tanking-guide/               | 
-| Basic Brawler PvE Guide    | brawler3, basicbrawler                          |                                                                   | 
+| Basic Brawler PvE Guide    | brawler3, basicbrawler                          |  https://essentialmana.com/brawler-pve/                                                                 | 
 | Token Shop List            | token, tokenshop                                |  https://essentialmana.com/token-shop/                            | 
 | Character Progression      | progression, character, gearing                 |  https://essentialmana.com/character-progression/                 | 
 | Leveling Guide             | leveling, leveling guide, levelingguide         |  https://essentialmana.com/leveling-guide/                        | 
